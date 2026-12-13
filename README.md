@@ -12,3 +12,4 @@ A small personal website built for the ITM 202 Unit 1 Lab. It practises HTML, CS
 
 - Name: Sujal Nakarmi
 - Roll number: 55
+Last edited on GitHub
